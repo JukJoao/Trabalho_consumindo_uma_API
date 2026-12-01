@@ -66,4 +66,4 @@ Acesse o link publicado na seção de `About` / `Deployments` deste repositório
 
 ### Localmente
 
-Baixe o arquivo `index.html` e abra-o em qualquer navegador moderno.
+Baixe o arquivo `index.html` e abra-o em qualquer navegador.
